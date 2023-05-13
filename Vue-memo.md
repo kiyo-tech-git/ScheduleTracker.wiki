@@ -1,0 +1,1 @@
+src/main.js -> entry point of vue
